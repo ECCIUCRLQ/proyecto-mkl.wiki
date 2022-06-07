@@ -2,7 +2,7 @@
 
 Para la instalación se necesita un sistema operativo de 64 bits, para este proyecto se utilizó la distribución de Linux Ubuntu.
 
-### A continuación se detallarán los pasos para la correcta instalación de Simics: ###
+**A continuación se detallarán los pasos para la correcta instalación de Simics:**
 
 1. Acceder a la siguiente dirección [Simics Download](https://lemcenter.intel.com/productDownload/productDownload) y descargar los paquetes correspondientes al sistema operativo Linux.
 
