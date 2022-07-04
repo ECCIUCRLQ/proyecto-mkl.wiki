@@ -2,7 +2,7 @@
 
 Consta de cinco partes: 
 
-1. Simulación de Simics: se utiliza la herramienta [Intel Simics](https://github.com/ECCIUCRLQ/proyecto-mkl/wiki#qu%C3%A9-es-simics)para crear un entorno de hardware. Esto se realizará con el fin de utilizar una conexión PCI en conjunto con la simulación de una [dispositivo PCI](https://github.com/ECCIUCRLQ/proyecto-mkl/wiki/PCI#qu%C3%A9-es-un-dispositivo-pci) basado en una cámara fotográfica. La cámara podrá tomar una fotografía y aplicarle diferentes filtros. 
+1. Simulación de Simics: se utiliza la herramienta [Intel Simics](https://github.com/ECCIUCRLQ/proyecto-mkl/wiki#qu%C3%A9-es-simics) para crear un entorno de hardware. Esto se realizará con el fin de utilizar una conexión PCI en conjunto con la simulación de una [dispositivo PCI](https://github.com/ECCIUCRLQ/proyecto-mkl/wiki/PCI#qu%C3%A9-es-un-dispositivo-pci) basado en una cámara fotográfica. La cámara podrá tomar una fotografía y aplicarle diferentes filtros. 
 
 2. Driver: toma la fotografía y la envía a post procesamiento para la aplicación de filtros.
 
