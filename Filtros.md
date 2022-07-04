@@ -12,7 +12,7 @@ El formato BMP o mapa de bits se utiliza para guardar imágenes mediante un conj
 Este formato es independiente al dispositivo lo cual le permite conservar su calidad original si se transfiere a otro dispositivo.
 
 <p align="center">
-  <img width="600" src="https://user-images.githubusercontent.com/56239393/177215492-b9c0086a-461f-4ea7-b74a-94bf6a1a4d65.png">
+  <img width="200" src="https://user-images.githubusercontent.com/56239393/177215492-b9c0086a-461f-4ea7-b74a-94bf6a1a4d65.png">
 </p>
 
 ## Filtros utilizados en el proyecto ## 
