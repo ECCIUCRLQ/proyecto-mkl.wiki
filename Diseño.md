@@ -6,7 +6,7 @@ Consta de cinco partes:
 
 2. Driver: toma la fotografía y la envía a post procesamiento para la aplicación de filtros.
 
-3. Filtros: 
+3. Filtros: se recibe una imagen en formato de mapa de bits a la cual se le aplican varios [filtros fotográficos](https://github.com/ECCIUCRLQ/proyecto-mkl/wiki/Filtros#qu%C3%A9-es-un-filtro-fotogr%C3%A1fico).
 
 4. Interfaz de usuario: permite la visualización de la imagen original y el resultado con los diferentes filtros.
 
