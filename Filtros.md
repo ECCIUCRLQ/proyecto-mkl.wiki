@@ -8,6 +8,8 @@ Para el proyecto se recibe una fotografía en formato de BMP, a la cual se le ap
 
 ## ¿Qué es el formato BMP? ## 
 
+El formato BMP o mapa de bits se utiliza para guardar imágenes 
+
 ## Filtros utilizados en el proyecto ## 
 
 **Desaturación:** A los pixeles se les asignara un valor entre 1 y 0 con respecto a los valores R, G, y B, donde 0 es negro y 1 es blanco.
