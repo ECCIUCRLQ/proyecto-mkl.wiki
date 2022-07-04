@@ -11,6 +11,10 @@ Para el proyecto se recibe una fotografía en formato de BMP, a la cual se le ap
 El formato BMP o mapa de bits se utiliza para guardar imágenes mediante un conjunto de direcciones pertenecientes a una matriz de píxeles además contiene una cabecera que almacena diferente información sobre la fotografía en cuestión, tal como: el tamaño de la imagen, si tiene compresión o cuantos bytes representa cada pixel.
 Este formato es independiente al dispositivo lo cual le permite conservar su calidad original si se transfiere a otro dispositivo.
 
+<p align="center">
+  <img width="600" src="https://user-images.githubusercontent.com/56239393/177215492-b9c0086a-461f-4ea7-b74a-94bf6a1a4d65.png">
+</p>
+
 ## Filtros utilizados en el proyecto ## 
 
 **Desaturación:** A los pixeles se les asignara un valor entre 1 y 0 con respecto a los valores R, G, y B, donde 0 es negro y 1 es blanco.
